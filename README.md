@@ -8,5 +8,5 @@ residential school which I attended (and lived in) for two years aged
 school).
 
 Anyway visit
-[billhails.github.io/WindlestoneHall](https://billhails.giithub.io/WindlestoneHall)
+[billhails.github.io/WindlestoneHall](https://billhails.github.io/WindlestoneHall)
 for an unguided walkthrough.
